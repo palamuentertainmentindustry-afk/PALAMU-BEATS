@@ -74,5 +74,30 @@ nav a{margin-left:7px;font-size:12px}
 PALAMU BEATS © 2026 | All Rights Reserved
 </footer>
 <script src="js/script.js"></script>
+<section id="upload">
+  <h2>Submit Your Song</h2>
+
+  <form>
+    <label>Artist Name</label>
+    <input type="text" placeholder="Singer Name" required>
+
+    <label>Song Title</label>
+    <input type="text" placeholder="Song Name" required>
+
+    <label>Music Composer</label>
+    <input type="text" placeholder="Composer Name">
+
+    <label>Release Date</label>
+    <input type="date" required>
+
+    <label>Upload Song (WAV / MP3)</label>
+    <input type="file" accept=".wav,.mp3" required>
+
+    <label>Upload Cover Art</label>
+    <input type="file" accept="image/*" required>
+
+    <button type="submit">Submit Song</button>
+  </form>
+</section>
 </body>
 </html>
